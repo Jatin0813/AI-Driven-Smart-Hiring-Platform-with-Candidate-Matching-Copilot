@@ -4,6 +4,10 @@ A role-based recruitment application with a Next.js interface, a FastAPI backend
 
 ## Public demonstration
 
+[**Open Recruitment Copilot**](https://recruitment-copilot-jatin.onrender.com) · [Service health](https://recruitment-copilot-jatin.onrender.com/health)
+
+Start with **Try resume parsing**. Choose a sample PDF or DOCX, compare the extracted profile with the source, then open **View learning plan**. For the recruiter view, choose **Hiring analytics** and filter by job. The free service can take a moment to wake up after inactivity.
+
 **Dockerfile.demo** serves the interactive public demo. The server uses generated examples only. Explore the resume parser, job matches, analytics, course recommendations and multiple-choice practice without creating an account. Personal uploads, recording, account management and changes to shared data are disabled.
 
 ```sh
