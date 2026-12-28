@@ -1,0 +1,97 @@
+{
+  "dataset": "M4 synthetic fixtures v1",
+  "parsing": {
+    "documents": {
+      "pdf": 8,
+      "docx": 8
+    },
+    "fields_checked": 112,
+    "correct": 109,
+    "accuracy_pct": 97.32,
+    "target_pct": 90,
+    "meets_target": true,
+    "method": "Exact normalized field values, phone digits and order-independent skill/project lists. Every field on a failed upload counts as a miss.",
+    "per_field_correct": {
+      "name": 16,
+      "email": 16,
+      "phone": 16,
+      "education": 16,
+      "experience_years": 16,
+      "skills": 13,
+      "projects": 16
+    },
+    "misses": [
+      {
+        "fixture": 1,
+        "format": "docx",
+        "field": "skills",
+        "http": 201
+      },
+      {
+        "fixture": 13,
+        "format": "docx",
+        "field": "skills",
+        "http": 201
+      },
+      {
+        "fixture": 14,
+        "format": "pdf",
+        "field": "skills",
+        "http": 201
+      }
+    ]
+  },
+  "matching": {
+    "vacancies": 8,
+    "pairs": 32,
+    "threshold": 70,
+    "method": "Compare the existing job matcher score >= threshold to fixed binary review labels. Uses structured profiles, independent of resume extraction and interview ranking.",
+    "accuracy_pct": 93.75,
+    "target_pct": 85,
+    "meets_target": true,
+    "confusion": {
+      "tp": 16,
+      "tn": 14,
+      "fp": 2,
+      "fn": 0
+    },
+    "misses": [
+      {
+        "role": "Frontend developer",
+        "case": 3,
+        "expected": false,
+        "score": 72
+      },
+      {
+        "role": "Cloud engineer",
+        "case": 2,
+        "expected": false,
+        "score": 80
+      }
+    ]
+  },
+  "api": {
+    "method": "Authenticated in-process FastAPI TestClient GET, sequential, three warmups per route, nearest-rank p95. Includes request handling and serialization. Excludes network, browser rendering, concurrent load and AI generation.",
+    "recruiter_applications": 200,
+    "excluded_other_recruiter_applications": 10,
+    "endpoints": {
+      "/api/dashboard": {
+        "measurements": 30,
+        "median_ms": 12.92,
+        "p95_ms": 15.24,
+        "max_ms": 16.33,
+        "target_p95_below_ms": 2000,
+        "meets_target": true
+      },
+      "/api/analytics": {
+        "measurements": 30,
+        "median_ms": 28.77,
+        "p95_ms": 37.42,
+        "max_ms": 44.35,
+        "target_p95_below_ms": 2000,
+        "meets_target": true
+      }
+    }
+  },
+  "limits": "Synthetic checks only. No production resumes, scanned images, hiring outcomes, browser load times or user satisfaction measured. Not evidence of real-world accuracy."
+}

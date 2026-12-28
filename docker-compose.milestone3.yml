@@ -1,0 +1,59 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: hiringdb
+      POSTGRES_USER: copilot
+      POSTGRES_PASSWORD: local-demo-only
+    volumes:
+      - studio_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U copilot -d hiringdb"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment: &studio_environment
+      DATABASE_URL: postgresql+psycopg://copilot:local-demo-only@postgres:5432/hiringdb
+      UPLOAD_DIR: /data/uploads
+      STUDIO_MODE: demo
+      MODERATOR_INVITE_CODE: local-demo-moderator
+    command: ["sh", "-c", "python -m alembic upgrade head && python -m scripts.seed_studio_demo && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - studio_uploads:/data/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 20
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment: *studio_environment
+    command: ["python", "-m", "scripts.studio_worker"]
+    depends_on:
+      api:
+        condition: service_healthy
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    environment:
+      API_BASE_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  studio_postgres:
+  studio_uploads:

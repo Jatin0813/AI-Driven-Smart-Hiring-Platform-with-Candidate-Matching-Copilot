@@ -1,0 +1,51 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    # Existing local volumes use the same additive SQLite startup as the desktop launcher.
+    command: ["uvicorn", "scripts.hosted:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment: &local_settings
+      DATABASE_URL: sqlite:////data/recruitment_copilot.db
+      UPLOAD_DIR: /data/uploads
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      MODERATOR_INVITE_CODE: ${MODERATOR_INVITE_CODE:-Copilot-Moderator-2026}
+      SESSION_HOURS: ${SESSION_HOURS:-12}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - copilot_data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    command: ["python", "-m", "scripts.studio_worker"]
+    environment: *local_settings
+    volumes:
+      - copilot_data:/data
+    depends_on:
+      api:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    environment:
+      API_BASE_URL: http://api:8000
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  copilot_data:

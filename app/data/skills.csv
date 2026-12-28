@@ -1,0 +1,244 @@
+skill,aliases
+Python,Py
+Java,
+JavaScript,JS
+TypeScript,TS
+C++,CPP
+C#,C Sharp
+C Programming,C language
+Go,Golang
+Rust,
+Ruby,
+PHP,
+Swift,
+Kotlin,
+Dart,
+Scala,
+MATLAB,
+Julia,
+Perl,
+Bash,Bourne shell
+PowerShell,Powershell scripting
+HTML,HTML5
+CSS,CSS3
+SQL,Structured Query Language
+PL/SQL,PL SQL
+T-SQL,Transact SQL|T SQL
+PostgreSQL,Postgres
+MySQL,
+Microsoft SQL Server,MS SQL Server|MSSQL|SQL Server
+Oracle Database,Oracle DB
+SQLite,
+MongoDB,Mongo
+Redis,
+Cassandra,Apache Cassandra
+DynamoDB,Amazon DynamoDB
+Elasticsearch,Elastic Search
+OpenSearch,
+Neo4j,
+Snowflake,
+BigQuery,Google BigQuery
+Amazon Redshift,Redshift
+Databricks,
+Pandas,
+NumPy,Numpy
+SciPy,
+Scikit-learn,sklearn|scikit learn
+TensorFlow,Tensor Flow
+PyTorch,Torch
+Keras,
+XGBoost,XG Boost
+LightGBM,Light GBM
+CatBoost,Cat Boost
+OpenCV,Open CV
+Machine Learning,ML|MachineLearning
+Deep Learning,DL|DeepLearning
+Artificial Intelligence,AI|ArtificialIntelligence
+Generative AI,GenAI|Generative Artificial Intelligence
+Large Language Models,LLM|LLMs|Large Language Model
+Natural Language Processing,NLP
+Computer Vision,CV
+Reinforcement Learning,RL
+Statistical Modeling,Statistical Modelling
+Data Science,DataScientist
+Data Analysis,Data Analytics
+Data Visualization,Data Viz|Data Visualisation
+Feature Engineering,
+Model Evaluation,
+Model Deployment,
+MLOps,ML Ops
+Prompt Engineering,
+Retrieval Augmented Generation,RAG
+Transformers,
+Hugging Face,HuggingFace
+LangChain,
+LlamaIndex,Llama Index
+spaCy,Spacy
+NLTK,Natural Language Toolkit
+Apache Spark,Spark
+PySpark,Pyspark
+Hadoop,Apache Hadoop
+Apache Kafka,Kafka
+Apache Airflow,Airflow
+dbt,Data Build Tool
+Apache Flink,Flink
+Apache Beam,Beam
+ETL,Extract Transform Load
+ELT,Extract Load Transform
+Data Warehousing,Data Warehouse
+Data Modeling,Data Modelling
+React,React.js|ReactJS
+Angular,AngularJS
+Vue.js,Vue|VueJS
+Next.js,NextJS
+Node.js,NodeJS|Node
+Express.js,Express|ExpressJS
+NestJS,Nest.js
+FastAPI,Fast API
+Flask,
+Django,
+Spring Boot,SpringBoot
+Spring Framework,Spring
+ASP.NET,ASP Net
+.NET,.NET Core|DotNet|Dot Net
+Ruby on Rails,Rails
+Laravel,
+Symfony,
+Svelte,
+SvelteKit,Svelte Kit
+Redux,
+GraphQL,Graph QL
+REST APIs,REST API|RESTful API|REST
+gRPC,
+WebSockets,Web Socket
+Microservices,Microservice Architecture
+Responsive Web Design,Responsive Design
+Accessibility,Web Accessibility|a11y
+Webpack,
+Vite,
+Jest,
+Playwright,
+Cypress,
+Selenium,
+JUnit,
+Pytest,
+AWS,Amazon Web Services
+Microsoft Azure,Azure
+Google Cloud Platform,GCP|Google Cloud
+Docker,
+Kubernetes,K8s
+Helm,
+Terraform,
+Ansible,
+Jenkins,
+GitHub Actions,
+GitLab CI/CD,GitLab CI|GitLab CD
+Continuous Integration,CI
+Continuous Delivery,CD|Continuous Deployment
+CI/CD,CI CD
+Git,
+GitHub,
+GitLab,
+Bitbucket,
+Linux,
+Windows Server,
+Unix,
+Nginx,Engine X
+Apache HTTP Server,Apache Web Server
+Prometheus,
+Grafana,
+Datadog,
+New Relic,
+OpenTelemetry,
+ELK Stack,Elasticsearch Logstash Kibana
+Logstash,
+Kibana,
+CloudFormation,AWS CloudFormation
+Azure DevOps,
+Google Cloud Run,Cloud Run
+AWS Lambda,Lambda
+Amazon S3,S3
+Amazon EC2,EC2
+Azure Functions,
+Serverless Computing,Serverless
+Infrastructure as Code,IaC
+Networking,
+TCP/IP,
+DNS,
+Load Balancing,
+OAuth 2.0,OAuth
+OpenID Connect,OIDC
+JSON Web Tokens,JWT
+Cybersecurity,Information Security
+Application Security,AppSec
+Penetration Testing,Pen Testing
+OWASP,
+Encryption,
+Identity and Access Management,IAM
+Agile,Agile Methodology
+Scrum,
+Kanban,
+Project Management,Project Coordination
+Product Management,
+Business Analysis,
+Requirements Analysis,
+Technical Writing,
+Communication,Written Communication|Verbal Communication
+Leadership,Team Leadership
+Teamwork,Collaboration
+Problem Solving,Problem-Solving
+Critical Thinking,
+Stakeholder Management,
+Time Management,
+Mentoring,
+Negotiation,
+Customer Service,
+Presentation Skills,Public Speaking
+Microsoft Excel,Excel
+Microsoft Word,Word
+Microsoft PowerPoint,PowerPoint
+Microsoft Power BI,Power BI
+Tableau,
+Looker,
+Qlik Sense,Qlik
+Google Analytics,GA4
+Business Intelligence,BI
+Financial Modeling,Financial Modelling
+Salesforce,
+SAP,
+Workday,
+Figma,
+Adobe Photoshop,Photoshop
+Adobe Illustrator,Illustrator
+AutoCAD,
+SolidWorks,
+Embedded Systems,
+Internet of Things,IoT
+Arduino,
+Raspberry Pi,
+Electronics,
+VLSI Design,VLSI
+Verilog,
+VHDL,
+MATLAB Simulink,Simulink
+Quality Assurance,QA
+Manual Testing,
+Test Automation,
+Performance Testing,
+API Testing,
+User Experience Design,UX Design|UX
+User Interface Design,UI Design|UI
+Search Engine Optimization,SEO
+Content Strategy,
+Copywriting,
+Digital Marketing,
+Human Resources,HR
+Recruiting,Talent Acquisition
+Payroll,
+Supply Chain Management,SCM
+Inventory Management,
+Healthcare Analytics,
+Clinical Research,
+Laboratory Techniques,
+Teaching,
+Curriculum Development,
